@@ -1,0 +1,11 @@
+{
+  "name": "india-paper-trading",
+  "version": "1.0.0",
+  "description": "Virtual (paper) trading for NSE and BSE stocks with accounts, SQLite and a REST API. Zero dependencies.",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings server/index.js",
+    "test": "node --test --no-warnings tests/*.test.js"
+  }
+}
